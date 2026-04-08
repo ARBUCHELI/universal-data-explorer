@@ -1,0 +1,5 @@
+{
+  "name": "Universal Data Explorer",
+  "description": "A versatile data analysis platform that allows users to upload CSV files and visualize trends, distributions, and detailed records through interactive charts.",
+  "requestFramePermissions": []
+}
